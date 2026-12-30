@@ -6,6 +6,7 @@ A system to analyze Google Maps review credibility and detect fake reviews using
 ## Features
 - **Place Analysis**: Analyze Google Maps reviews via SerpAPI — core workflow
 - **Hybrid Scoring**: Rules + ML model, with Qwen3-14B as LLM judge for borderline cases (30–70% trust score)
+- **ML Model**: Uses the model trained on your human labels (`ml/train_pipeline.py`) when there is one, otherwise the bundled baseline (`ml/train.py`). The baseline is trained on synthetic data, so treat its scores as a demo
 - **Auto-Queue**: Borderline reviews judged by LLM are automatically added to labeling queue (`pre_label` = LLM verdict)
 - **Labeling Pipeline**: Web UI + Discord interactive buttons for semi-automated dataset curation
 - **Remote Control**: OpenClaw integration — trigger analyses, run tests, monitor system via Discord
